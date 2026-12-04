@@ -1,0 +1,58 @@
+{
+  "dataset": "scikit-learn Digits 8x8 (NOT MNIST)",
+  "samples_total": 1797,
+  "train_size": 1437,
+  "test_size": 360,
+  "seed": 42,
+  "model": "small convolutional neural network (CNN)",
+  "attack": "untargeted, white-box FGSM; pixel range [0,1]",
+  "epochs": 25,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "train_loss_final": 0.067,
+  "results": [
+    {
+      "epsilon": 0.0,
+      "accuracy_percent": 96.11,
+      "attack_success_on_originally_correct_percent": 0.0,
+      "successful_attacks": 0,
+      "originally_correct": 346
+    },
+    {
+      "epsilon": 0.05,
+      "accuracy_percent": 81.11,
+      "attack_success_on_originally_correct_percent": 15.61,
+      "successful_attacks": 54,
+      "originally_correct": 346
+    },
+    {
+      "epsilon": 0.1,
+      "accuracy_percent": 49.72,
+      "attack_success_on_originally_correct_percent": 48.27,
+      "successful_attacks": 167,
+      "originally_correct": 346
+    },
+    {
+      "epsilon": 0.15,
+      "accuracy_percent": 20.56,
+      "attack_success_on_originally_correct_percent": 78.61,
+      "successful_attacks": 272,
+      "originally_correct": 346
+    },
+    {
+      "epsilon": 0.2,
+      "accuracy_percent": 5.56,
+      "attack_success_on_originally_correct_percent": 94.22,
+      "successful_attacks": 326,
+      "originally_correct": 346
+    },
+    {
+      "epsilon": 0.3,
+      "accuracy_percent": 0.28,
+      "attack_success_on_originally_correct_percent": 99.71,
+      "successful_attacks": 345,
+      "originally_correct": 346
+    }
+  ],
+  "note": "Accuracy and attack-success metrics are from this run, not the Goodfellow paper."
+}
